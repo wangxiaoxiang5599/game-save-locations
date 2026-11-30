@@ -1,0 +1,2960 @@
+[
+  {
+    "slug": "balatro",
+    "name": "Balatro",
+    "url": "https://saveeditors.org/games/balatro/",
+    "developer": "LocalThunk / Playstack",
+    "released": "2024",
+    "engine": "LÖVE (Lua)",
+    "save_format": "text",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\Balatro\\1\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Balatro/1/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/2379780/pfx/drive_c/users/steamuser/AppData/Roaming/Balatro/1/"
+      }
+    ],
+    "files": [
+      "1\\save.jkr",
+      "1\\profile.jkr",
+      "settings.jkr"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/balatro/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "BalatroSaveEditor",
+        "url": "https://github.com/TeddyHuang-00/BalatroSaveEditor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Command line",
+        "author": "TeddyHuang-00",
+        "last_updated": "2025-03"
+      }
+    ]
+  },
+  {
+    "slug": "baldurs-gate-3",
+    "name": "Baldur's Gate 3",
+    "url": "https://saveeditors.org/games/baldurs-gate-3/",
+    "developer": "Larian Studios",
+    "released": "2023",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\Larian Studios\\Baldur's Gate 3\\PlayerProfiles\\Public\\Savegames\\Story\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Documents/Larian Studios/Baldur's Gate 3/PlayerProfiles/Public/Savegames/Story/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/1086940/pfx/drive_c/users/steamuser/AppData/Local/Larian Studios/Baldur's Gate 3/PlayerProfiles/Public/Savegames/Story/"
+      }
+    ],
+    "files": [
+      "Savegames\\Story\\<name>\\<name>.lsv"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "LSLib (ConverterApp / Divine)",
+        "url": "https://github.com/Norbyte/lslib",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "Norbyte",
+        "last_updated": "2026-03"
+      }
+    ]
+  },
+  {
+    "slug": "baldurs-gate-2-enhanced-edition",
+    "name": "Baldur's Gate II: Enhanced Edition",
+    "url": "https://saveeditors.org/games/baldurs-gate-2-enhanced-edition/",
+    "developer": "Beamdog",
+    "released": "2013",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Baldur's Gate II - Enhanced Edition\\save\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Documents/Baldur's Gate II - Enhanced Edition/save/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Baldur's Gate II - Enhanced Edition/save/"
+      }
+    ],
+    "files": [
+      "save\\<number>-<name>\\BALDUR.gam",
+      "save\\<number>-<name>\\BALDUR.sav",
+      "save\\<number>-<name>\\BALDUR.bmp"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSEE Keeper",
+        "url": "https://github.com/bitumin/jseekeeper",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "bitumin",
+        "last_updated": "2022-01"
+      },
+      {
+        "name": "EE Keeper (Qt port)",
+        "url": "https://github.com/konserw/eekeeper-qt",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "konserw",
+        "last_updated": "2024-05"
+      }
+    ]
+  },
+  {
+    "slug": "baldurs-gate-enhanced-edition",
+    "name": "Baldur's Gate: Enhanced Edition",
+    "url": "https://saveeditors.org/games/baldurs-gate-enhanced-edition/",
+    "developer": "Beamdog",
+    "released": "2012",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Baldur's Gate - Enhanced Edition\\save\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Documents/Baldur's Gate - Enhanced Edition/save/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Baldur's Gate - Enhanced Edition/save/"
+      }
+    ],
+    "files": [
+      "save\\<number>-<name>\\BALDUR.gam",
+      "save\\<number>-<name>\\BALDUR.sav",
+      "save\\<number>-<name>\\BALDUR.bmp"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "EE Keeper (Qt port)",
+        "url": "https://github.com/konserw/eekeeper-qt",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "konserw",
+        "last_updated": "2024-05"
+      }
+    ]
+  },
+  {
+    "slug": "bloodborne",
+    "name": "Bloodborne",
+    "url": "https://saveeditors.org/games/bloodborne/",
+    "developer": "FromSoftware",
+    "released": "2015",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Emulator",
+        "path": "<shadPS4 folder>\\user\\savedata\\1\\<CUSA00900 | CUSA03173 | CUSA00207 | CUSA01363>\\SPRJ0005\\"
+      },
+      {
+        "platform": "PlayStation",
+        "path": "PS4 save data (encrypted)"
+      }
+    ],
+    "files": [
+      "userdata0000 ... userdata0009",
+      "userdata0010"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "Bloodborne Save Editor",
+        "url": "https://github.com/Noxde/Bloodborne-save-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "Noxde",
+        "last_updated": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "borderlands-4",
+    "name": "Borderlands 4",
+    "url": "https://saveeditors.org/games/borderlands-4/",
+    "developer": "Gearbox Software",
+    "released": "2025",
+    "engine": "Unreal Engine",
+    "save_format": "encrypted",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<SteamID or EpicID>\\Profiles\\client\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/1285190/pfx/drive_c/users/steamuser/Documents/My Games/Borderlands 4/Saved/SaveGames/"
+      }
+    ],
+    "files": [
+      "1.sav, 2.sav ... (characters)",
+      "profile.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Borderlands 4 Save Utility",
+        "url": "https://github.com/glacierpiece/borderlands-4-save-utility",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Command line",
+        "author": "glacierpiece",
+        "last_updated": "2025-09"
+      },
+      {
+        "name": "Borderlands 4 Save Editor",
+        "url": "https://github.com/superexboom/Borderlands4-SaveEditor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "superexboom",
+        "last_updated": "2026-10"
+      }
+    ]
+  },
+  {
+    "slug": "brotato",
+    "name": "Brotato",
+    "url": "https://saveeditors.org/games/brotato/",
+    "developer": "Blobfish",
+    "released": "2023",
+    "engine": "Godot",
+    "save_format": "json",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\Brotato\\<user-id>\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Brotato/<user-id>/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Brotato/<user-id>/"
+      }
+    ],
+    "files": [
+      "<user-id>\\save_*.json",
+      "<user-id>\\settings.json"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/brotato/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "celeste",
+    "name": "Celeste",
+    "url": "https://saveeditors.org/games/celeste/",
+    "developer": "Maddy Makes Games / Extremely OK Games",
+    "released": "2018",
+    "engine": "MonoGame / XNA",
+    "save_format": "xml",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "<Steam>\\steamapps\\common\\Celeste\\Saves\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Celeste/Saves/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Celeste/Saves/"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\MattMakesGamesInc.Celeste_79daxvg0dq3v6\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "Saves\\0.celeste",
+      "Saves\\1.celeste",
+      "Saves\\2.celeste",
+      "Saves\\settings.celeste"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/celeste/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "cult-of-the-lamb",
+    "name": "Cult of the Lamb",
+    "url": "https://saveeditors.org/games/cult-of-the-lamb/",
+    "developer": "Massive Monster",
+    "released": "2022",
+    "engine": "Unity",
+    "save_format": "encrypted",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Massive Monster\\Cult Of The Lamb\\saves\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Massive Monster/Cult Of The Lamb/saves/"
+      }
+    ],
+    "files": [
+      "saves\\ (one file per slot)",
+      "saves\\persistence.json",
+      "saves\\settings.json"
+    ],
+    "cloud_saves": "Steam Cloud syncs saves (not between Windows and Mac). Turn it off for the game while you edit, or Steam may put the old file back.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/cult-of-the-lamb/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "cotl-save-editor",
+        "url": "https://github.com/Khaomi/cotl-save-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "Khaomi",
+        "last_updated": "2025-07"
+      }
+    ]
+  },
+  {
+    "slug": "cuphead",
+    "name": "Cuphead",
+    "url": "https://saveeditors.org/games/cuphead/",
+    "developer": "Studio MDHR",
+    "released": "2017",
+    "engine": "Unity",
+    "save_format": "json",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\Cuphead\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/unity.Studio MDHR.Cuphead/Cuphead/"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\StudioMDHR.20872A364DAA1_tm1s6a95559gt\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "cuphead_player_data_v1_slot_0.sav",
+      "cuphead_player_data_v1_slot_1.sav",
+      "cuphead_player_data_v1_slot_2.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/cuphead/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "Dr. Kahl's Time Machine",
+        "url": "https://github.com/GeopJr/DrKahls-Time-Machine",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Web (browser)",
+        "author": "GeopJr",
+        "last_updated": "2022-07"
+      }
+    ]
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "name": "Cyberpunk 2077",
+    "url": "https://saveeditors.org/games/cyberpunk-2077/",
+    "developer": "CD Projekt Red",
+    "released": "2020",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Saved Games\\CD Projekt Red\\Cyberpunk 2077\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/1091500/pfx/drive_c/users/steamuser/Saved Games/CD Projekt Red/Cyberpunk 2077/"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/CD Projekt Red/Cyberpunk 2077/"
+      }
+    ],
+    "files": [
+      "<SaveName>\\sav.dat",
+      "metadata.9.json",
+      "screenshot.png"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "Cyber Engine Tweaks",
+        "url": "https://github.com/maximegmd/CyberEngineTweaks",
+        "ours": false,
+        "status": "Works",
+        "type": "Mod",
+        "author": "maximegmd and contributors",
+        "last_updated": "2026-11"
+      },
+      {
+        "name": "CyberCAT",
+        "url": "https://github.com/Deweh/CyberCAT",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Desktop app",
+        "author": "Deweh",
+        "last_updated": "2021-06"
+      }
+    ]
+  },
+  {
+    "slug": "darkest-dungeon",
+    "name": "Darkest Dungeon",
+    "url": "https://saveeditors.org/games/darkest-dungeon/",
+    "developer": "Red Hook Studios",
+    "released": "2016",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\262060\\remote\\profile_0\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Red Hook Studios/Darkest/"
+      }
+    ],
+    "files": [
+      "profile_0\\persist.estate.json",
+      "profile_0\\persist.roster.json",
+      "profile_0\\persist.game.json"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Darkest Dungeon Save Editor",
+        "url": "https://github.com/robojumper/DarkestDungeonSaveEditor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "robojumper",
+        "last_updated": "2026-03"
+      }
+    ]
+  },
+  {
+    "slug": "dave-the-diver",
+    "name": "Dave the Diver",
+    "url": "https://saveeditors.org/games/dave-the-diver/",
+    "developer": "Mintrocket",
+    "released": "2023",
+    "engine": "Unity",
+    "save_format": "encrypted",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\nexon\\DAVE THE DIVER\\SteamSData\\<user-id>\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/nexon/DAVE THE DIVER/SData/"
+      }
+    ],
+    "files": [
+      "GameSave_00_GD.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "DaveSaveEd",
+        "url": "https://github.com/FNGarvin/DaveSaveEd",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "FNGarvin",
+        "last_updated": "2026-07"
+      }
+    ]
+  },
+  {
+    "slug": "dead-space",
+    "name": "Dead Space (2008)",
+    "url": "https://saveeditors.org/games/dead-space/",
+    "developer": "EA Redwood Shores",
+    "released": "2008",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Electronic Arts\\Dead Space\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/17470/pfx/drive_c/users/steamuser/Documents/Electronic Arts/Dead Space/"
+      }
+    ],
+    "files": [
+      "one file per save slot (20 slots)"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "Dead Space PC Save Editor",
+        "url": "https://github.com/malkhal/Dead-Space-PC-Save-Editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "malkhal",
+        "last_updated": "2022-12"
+      }
+    ]
+  },
+  {
+    "slug": "dead-space-2",
+    "name": "Dead Space 2",
+    "url": "https://saveeditors.org/games/dead-space-2/",
+    "developer": "Visceral Games",
+    "released": "2011",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\EA Games\\Dead Space 2\\"
+      }
+    ],
+    "files": [
+      "one file per save slot; the number in the name is the slot"
+    ],
+    "cloud_saves": "according to PCGamingWiki, the Steam and Epic versions have no cloud saves, while the EA app version does. On Steam, the copy on your disk is the only one, so back it up before reinstalling Windows. On the EA app, turn cloud sync off while you edit.",
+    "tools": [
+      {
+        "name": "Dead Space 2 PC Save Editor",
+        "url": "https://github.com/VakhtinAndrey/Dead-Space-2-PC-Save-Editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "VakhtinAndrey",
+        "last_updated": "2023-07"
+      }
+    ]
+  },
+  {
+    "slug": "deltarune",
+    "name": "Deltarune",
+    "url": "https://saveeditors.org/games/deltarune/",
+    "developer": "Toby Fox",
+    "released": "2018 (Chapter 1), 2025 (Chapters 1-4)",
+    "engine": "GameMaker",
+    "save_format": "text",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\DELTARUNE\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/com.tobyfox.deltarune/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/1671210/pfx/drive_c/users/steamuser/AppData/Local/DELTARUNE/"
+      }
+    ],
+    "files": [
+      "filech1_0",
+      "filech2_0",
+      "filech4_2",
+      "dr.ini"
+    ],
+    "cloud_saves": "Steam Cloud keeps copies in Steam\\userdata\\<id>\\1671210. Turn cloud sync off while editing.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/deltarune/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "Tenna Editor",
+        "url": "https://tennaproject.com/",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "Tenna Project",
+        "last_updated": "2026-11 (0.17.0)"
+      }
+    ]
+  },
+  {
+    "slug": "disco-elysium",
+    "name": "Disco Elysium",
+    "url": "https://saveeditors.org/games/disco-elysium/",
+    "developer": "ZA/UM",
+    "released": "2019",
+    "engine": "Unity",
+    "save_format": "json",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\ZAUM Studio\\Disco Elysium\\SaveGames\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/ZAUM Studio/Disco Elysium/SaveGames/"
+      }
+    ],
+    "files": [
+      "SaveGames\\<name>.ntwtf.zip"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Disco Elysium Save Editor",
+        "url": "https://github.com/Adversarian/disco-elysium-save-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Adversarian",
+        "last_updated": "2026-09"
+      }
+    ]
+  },
+  {
+    "slug": "divinity-original-sin-2",
+    "name": "Divinity: Original Sin 2",
+    "url": "https://saveeditors.org/games/divinity-original-sin-2/",
+    "developer": "Larian Studios",
+    "released": "2017",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Larian Studios\\Divinity Original Sin 2\\PlayerProfiles\\<profile>\\Savegames\\Story\\"
+      }
+    ],
+    "files": [
+      "PlayerProfiles\\<profile>\\Savegames\\Story\\<name>\\<name>.lsv"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "LSLib (ConverterApp / Divine)",
+        "url": "https://github.com/Norbyte/lslib",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "Norbyte",
+        "last_updated": "2026-03"
+      }
+    ]
+  },
+  {
+    "slug": "dragon-quest-builders-2",
+    "name": "Dragon Quest Builders 2",
+    "url": "https://saveeditors.org/games/dragon-quest-builders-2/",
+    "developer": "Square Enix / Koei Tecmo",
+    "released": "2019 (PC)",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\DRAGON QUEST BUILDERS II\\Steam\\<SteamID>\\"
+      }
+    ],
+    "files": [
+      "CMNDAT.BIN",
+      "STGDATxx.BIN",
+      "AUTOxx.BIN",
+      "SCSHDAT.BIN"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "DQB2 save editor",
+        "url": "https://github.com/turtle-insect/DQB2",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "turtle-insect",
+        "last_updated": "2026-11"
+      },
+      {
+        "name": "DQB2 Island Editor",
+        "url": "https://github.com/Sapphire645/DQB2IslandEditor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Sapphire645",
+        "last_updated": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "enshrouded",
+    "name": "Enshrouded",
+    "url": "https://saveeditors.org/games/enshrouded/",
+    "developer": "Keen Games",
+    "released": "2024",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\1203620\\remote\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/userdata/<SteamID>/1203620/remote/"
+      }
+    ],
+    "files": [
+      "<8 hex characters> (character or world)",
+      "<8 hex characters>-index",
+      "enshrouded_user.json"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Enshrouded Save Editor",
+        "url": "https://www.nexusmods.com/enshrouded/mods/244",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "MrAmadis",
+        "last_updated": "2026-10"
+      }
+    ]
+  },
+  {
+    "slug": "fallout-shelter",
+    "name": "Fallout Shelter",
+    "url": "https://saveeditors.org/games/fallout-shelter/",
+    "developer": "Bethesda Softworks / Behaviour Interactive",
+    "released": "2015",
+    "engine": "Unity",
+    "save_format": "encrypted",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\FalloutShelter\\"
+      },
+      {
+        "platform": "Android",
+        "path": "Android/data/com.bethsoft.falloutshelter/files/"
+      },
+      {
+        "platform": "iOS",
+        "path": "App container (not user-accessible)"
+      }
+    ],
+    "files": [
+      "Vault1.sav",
+      "Vault1.sav.bkp"
+    ],
+    "cloud_saves": "The Steam version syncs vaults with Steam Cloud. Turn it off while you edit or the old vault comes back.",
+    "tools": [
+      {
+        "name": "Fallout Shelter Save Editor (web)",
+        "url": "https://github.com/dneverson/fallout-shelter-save-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "dneverson",
+        "last_updated": "2026-11"
+      },
+      {
+        "name": "FSSE",
+        "url": "https://github.com/robot9706/FSSE",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Desktop app",
+        "author": "robot9706",
+        "last_updated": "2019-04"
+      }
+    ]
+  },
+  {
+    "slug": "final-fantasy-vii",
+    "name": "Final Fantasy VII",
+    "url": "https://saveeditors.org/games/final-fantasy-vii/",
+    "developer": "Square",
+    "released": "1998 (PC), 2012 (Steam re-release)",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Square Enix\\FINAL FANTASY VII Steam\\user_<id>\\"
+      }
+    ],
+    "files": [
+      "save00.ff7 ... save09.ff7",
+      "metadata.xml"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Black Chocobo",
+        "url": "https://github.com/sithlord48/blackchocobo",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "sithlord48",
+        "last_updated": "2026-03"
+      }
+    ]
+  },
+  {
+    "slug": "ftl-faster-than-light",
+    "name": "FTL: Faster Than Light",
+    "url": "https://saveeditors.org/games/ftl-faster-than-light/",
+    "developer": "Subset Games",
+    "released": "2012",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\FasterThanLight\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/fasterthanlight/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/FasterThanLight/"
+      }
+    ],
+    "files": [
+      "ae_prof.sav",
+      "continue.sav",
+      "prof.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs the profile and run (not across operating systems). If Steam restores the old file after you edit, turn off Steam Cloud for the game while you edit.",
+    "tools": [
+      {
+        "name": "FTL Profile Editor",
+        "url": "https://github.com/Vhati/ftl-profile-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "Vhati",
+        "last_updated": "2021-08"
+      }
+    ]
+  },
+  {
+    "slug": "graveyard-keeper",
+    "name": "Graveyard Keeper",
+    "url": "https://saveeditors.org/games/graveyard-keeper/",
+    "developer": "Lazy Bear Games",
+    "released": "2018",
+    "engine": "Unity",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/unity.LazyBearGames.GraveyardKeeper/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/Lazy Bear Games/Graveyard Keeper/"
+      }
+    ],
+    "files": [
+      "<slot>.dat",
+      "<slot>.info"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Graveyard Keeper Savefile Editor",
+        "url": "https://github.com/NetroScript/Graveyard-Keeper-Savefile-Editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "NetroScript",
+        "last_updated": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "graveyard-keeper-2",
+    "name": "Graveyard Keeper 2",
+    "url": "https://saveeditors.org/games/graveyard-keeper-2/",
+    "developer": "Lazy Bear Games",
+    "released": "2026",
+    "engine": "Unity",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Lazy Bear Games\\Graveyard Keeper 2\\"
+      }
+    ],
+    "files": [
+      "*.dat",
+      "*.info"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Graveyard Keeper 2 Save Editor",
+        "url": "https://github.com/NetroScript/graveyard-keeper-2-savegame-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "NetroScript",
+        "last_updated": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "grim-dawn",
+    "name": "Grim Dawn",
+    "url": "https://saveeditors.org/games/grim-dawn/",
+    "developer": "Crate Entertainment",
+    "released": "2016",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\Grim Dawn\\save\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/userdata/<SteamID>/219990/remote/save/"
+      }
+    ],
+    "files": [
+      "save\\main\\_<character>\\player.gdc",
+      "save\\transfer.gst"
+    ],
+    "cloud_saves": "With Cloud Saving enabled in the game (the default), characters live in Steam userdata, not Documents. Turn cloud saving off in the game and in Steam while you edit.",
+    "tools": [
+      {
+        "name": "gd-edit (maintained fork)",
+        "url": "https://github.com/GrimDawn-max/gd-edit",
+        "ours": false,
+        "status": "Works",
+        "type": "Command line",
+        "author": "GrimDawn-max",
+        "last_updated": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "hades",
+    "name": "Hades",
+    "url": "https://saveeditors.org/games/hades/",
+    "developer": "Supergiant Games",
+    "released": "2020",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Saved Games\\Hades\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Supergiant Games/Hades/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/1145360/pfx/drive_c/users/steamuser/Documents/Saved Games/Hades/"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\SupergiantGamesLLC.Hades_q53c1yqmx7pha\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "Profile1.sav",
+      "Profile1_Temp.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Hades Save Editor",
+        "url": "https://github.com/zsennenga/hades_save_editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "zsennenga",
+        "last_updated": "2024-02"
+      }
+    ]
+  },
+  {
+    "slug": "hollow-knight",
+    "name": "Hollow Knight",
+    "url": "https://saveeditors.org/games/hollow-knight/",
+    "developer": "Team Cherry",
+    "released": "2017",
+    "engine": "Unity",
+    "save_format": "AES-encrypted JSON",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/unity.Team Cherry.Hollow Knight/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/Team Cherry/Hollow Knight/"
+      }
+    ],
+    "files": [
+      "user1.dat ... user4.dat",
+      "user1.dat.bak1"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Hollow Knight Save Editor",
+        "url": "https://saveeditors.org/games/hollow-knight/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "Hollow (online save editor)",
+        "url": "https://github.com/bloodorca/hollow",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "bloodorca",
+        "last_updated": "2019-06"
+      },
+      {
+        "name": "Hollow Knight Completion Check",
+        "url": "https://github.com/ReznoRMichael/hollow-knight-completion-check",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "ReznoRMichael",
+        "last_updated": "2025-10"
+      },
+      {
+        "name": "Hollow Knight Save Manager",
+        "url": "https://github.com/KayDeeTee/Hollow-Knight-SaveManager",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Desktop app",
+        "author": "KayDeeTee",
+        "last_updated": "2019-03"
+      }
+    ]
+  },
+  {
+    "slug": "hollow-knight-silksong",
+    "name": "Hollow Knight: Silksong",
+    "url": "https://saveeditors.org/games/hollow-knight-silksong/",
+    "developer": "Team Cherry",
+    "released": "2025",
+    "engine": "Unity",
+    "save_format": "encrypted",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Team Cherry\\Hollow Knight Silksong\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/unity.Team-Cherry.Silksong/default/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/Team Cherry/Hollow Knight Silksong/"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\TeamCherry.HollowKnightSilksong_y4jvztpgccj42\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "user1.dat",
+      "user2.dat",
+      "user3.dat",
+      "user4.dat"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Silksong Save Editor",
+        "url": "https://github.com/moeakwak/silksong-save-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "moeakwak",
+        "last_updated": "2025-09"
+      }
+    ]
+  },
+  {
+    "slug": "holocure",
+    "name": "HoloCure - Save the Fans!",
+    "url": "https://saveeditors.org/games/holocure/",
+    "developer": "Kay Yu (fan game, hololive)",
+    "released": "2022 (Steam: August 2023)",
+    "engine": "GameMaker",
+    "save_format": "base64",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\HoloCure\\save_n.dat"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/2420510/pfx/drive_c/users/steamuser/AppData/Local/HoloCure/"
+      }
+    ],
+    "files": [
+      "save_n.dat"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/holocure/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "HoloCure Save Editor",
+        "url": "https://github.com/Rosian-Dev/HoloCure-Save-Editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Python)",
+        "author": "Rosian-Dev",
+        "last_updated": "2026-06"
+      },
+      {
+        "name": "HoloCureManager",
+        "url": "https://github.com/rnveach/HoloCureManager",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Command line",
+        "author": "rnveach",
+        "last_updated": "2025-12"
+      },
+      {
+        "name": "HoloCure Save Tool",
+        "url": "https://github.com/aclich/Holocure_save_editor",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Desktop app",
+        "author": "aclich",
+        "last_updated": "2022-09"
+      }
+    ]
+  },
+  {
+    "slug": "inscryption",
+    "name": "Inscryption",
+    "url": "https://saveeditors.org/games/inscryption/",
+    "developer": "Daniel Mullins Games / Devolver Digital",
+    "released": "2021",
+    "engine": "Unity",
+    "save_format": "Odin JSON-style text",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "<Steam>\\steamapps\\common\\Inscryption\\SaveFile.gwsave"
+      },
+      {
+        "platform": "macOS",
+        "path": "Inscryption.app/SaveFile.gwsave"
+      },
+      {
+        "platform": "Microsoft Store / PC Game Pass",
+        "path": "%LOCALAPPDATA%\\Packages\\DevolverDigital.Inscryption_6kzv4j18v0c96\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "SaveFile.gwsave",
+      "SaveFile-Backup.gwsave",
+      "ModdedSaveFile.gwsave"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/inscryption/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "Inscryption Save Editor",
+        "url": "https://github.com/jlcrochet/inscryption_save_editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "jlcrochet",
+        "last_updated": "2026-09"
+      }
+    ]
+  },
+  {
+    "slug": "into-the-breach",
+    "name": "Into the Breach",
+    "url": "https://saveeditors.org/games/into-the-breach/",
+    "developer": "Subset Games",
+    "released": "2018",
+    "engine": "Own engine",
+    "save_format": "text",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\Into The Breach\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/IntoTheBreach/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/IntoTheBreach/"
+      }
+    ],
+    "files": [
+      "profile_<name>\\saveData.lua",
+      "settings.lua"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/into-the-breach/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "kingdom-two-crowns",
+    "name": "Kingdom Two Crowns",
+    "url": "https://saveeditors.org/games/kingdom-two-crowns/",
+    "developer": "Coatsink, noio, Licorice",
+    "released": "2018",
+    "engine": "Unity",
+    "save_format": "json",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\noio\\KingdomTwoCrowns\\Release\\global-v35"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/nl.noio.kingdom-two-crowns/Release/global-v35"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/noio/KingdomTwoCrowns/Release/global-v35"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\RawFury.0a615e32-96fb-4bd7-a194-f1dc1fdb4f1f_9s0pnehqffj7t\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "Release\\global-v35"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/kingdom-two-crowns/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "ktc-edit",
+        "url": "https://github.com/lxwiq/ktc-edit",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "lxwiq",
+        "last_updated": "2026-10"
+      }
+    ]
+  },
+  {
+    "slug": "mass-effect-legendary-edition",
+    "name": "Mass Effect Legendary Edition",
+    "url": "https://saveeditors.org/games/mass-effect-legendary-edition/",
+    "developer": "BioWare",
+    "released": "2021",
+    "engine": "Unreal Engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\BioWare\\Mass Effect Legendary Edition\\Save\\"
+      }
+    ],
+    "files": [
+      "ME1\\*.pcsav",
+      "ME2\\*.pcsav",
+      "ME3\\*.pcsav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Trilogy Save Editor",
+        "url": "https://github.com/KarlitosVII/trilogy-save-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "KarlitosVII",
+        "last_updated": "2023-08"
+      }
+    ]
+  },
+  {
+    "slug": "mewgenics",
+    "name": "Mewgenics",
+    "url": "https://saveeditors.org/games/mewgenics/",
+    "developer": "Edmund McMillen and Tyler Glaiel",
+    "released": "2026",
+    "engine": "Own engine",
+    "save_format": "sqlite",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\Glaiel Games\\Mewgenics\\<user-id>\\saves\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/686060/pfx/drive_c/users/steamuser/AppData/Roaming/Glaiel Games/Mewgenics/<user-id>/saves/"
+      }
+    ],
+    "files": [
+      "saves\\steamcampaign01.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Mewgenics Save Editor (web)",
+        "url": "https://github.com/michael-trinity/mewgenics-savegame-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "michael-trinity",
+        "last_updated": "2026-03"
+      },
+      {
+        "name": "Mewgenics Save Editor (CLI)",
+        "url": "https://github.com/accessiblefish/mewgenics-save-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Command line",
+        "author": "accessiblefish",
+        "last_updated": "2026-06"
+      }
+    ]
+  },
+  {
+    "slug": "monster-hunter-stories-2",
+    "name": "Monster Hunter Stories 2: Wings of Ruin",
+    "url": "https://saveeditors.org/games/monster-hunter-stories-2/",
+    "developer": "Capcom",
+    "released": "2021",
+    "engine": "Own engine",
+    "save_format": "encrypted",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\1277400\\remote\\"
+      }
+    ],
+    "files": [
+      "slot save files",
+      "mhr_sys.sav"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "MHS2 Save Tools",
+        "url": "https://github.com/AsteriskAmpersand/MHST2-Save-Tools",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "AsteriskAmpersand",
+        "last_updated": "2021-08"
+      },
+      {
+        "name": "Monster Hunter Stories 2 editor",
+        "url": "https://github.com/turtle-insect/MonsterHunterStories2",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "turtle-insect",
+        "last_updated": "2026-05"
+      },
+      {
+        "name": "mhst2-save-editor",
+        "url": "https://github.com/Fexty12573/mhst2-save-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Fexty12573",
+        "last_updated": "2021-09"
+      }
+    ]
+  },
+  {
+    "slug": "need-for-speed-underground-2",
+    "name": "Need for Speed Underground 2",
+    "url": "https://saveeditors.org/games/need-for-speed-underground-2/",
+    "developer": "EA Black Box",
+    "released": "2004",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\NFS Underground 2\\<profile name>\\"
+      }
+    ],
+    "files": [
+      "<Profile>\\<Profile>",
+      "GARAGE.DAT"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "Need for Speed Underground 2 Save Editor",
+        "url": "https://saveeditors.org/games/need-for-speed-underground-2/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "NFS Underground 2 Save Editor (web)",
+        "url": "https://github.com/Starladdey/nfsu2-save-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "Starladdey",
+        "last_updated": "2026-11"
+      },
+      {
+        "name": "NFSU2 Save Editor V2",
+        "url": "https://github.com/matheusdmm/NFSU2SaveEditorV2",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "matheusdmm",
+        "last_updated": "2026-04"
+      }
+    ]
+  },
+  {
+    "slug": "neverwinter-nights-2-enhanced-edition",
+    "name": "Neverwinter Nights 2: Enhanced Edition",
+    "url": "https://saveeditors.org/games/neverwinter-nights-2-enhanced-edition/",
+    "developer": "Obsidian Entertainment / Aspyr",
+    "released": "2025 (Enhanced Edition), 2006 (original)",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Neverwinter Nights 2\\saves\\"
+      }
+    ],
+    "files": [
+      "saves\\<number> - <name>\\"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "NWN2 Enhanced Edition Save Editor",
+        "url": "https://github.com/Micromanner/nwn2-ee-save-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "Micromanner",
+        "last_updated": "2026-10"
+      }
+    ]
+  },
+  {
+    "slug": "nier-automata",
+    "name": "NieR:Automata",
+    "url": "https://saveeditors.org/games/nier-automata/",
+    "developer": "PlatinumGames / Square Enix",
+    "released": "2017",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\NieR_Automata\\"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\39EA002F.NieRAutomataPC_n746a19ndrrjg\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "SlotData_0.dat",
+      "SlotData_1.dat",
+      "SlotData_2.dat",
+      "GameData.dat"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "NieR:Automata editor",
+        "url": "https://github.com/CensoredUsername/Nier-Automata-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "CensoredUsername",
+        "last_updated": "2017-07"
+      },
+      {
+        "name": "NieR:Automata SteamID64 Editor",
+        "url": "https://github.com/Aemony/NieRAutomata-SteamID64-Editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Aemony",
+        "last_updated": "2018-02"
+      }
+    ]
+  },
+  {
+    "slug": "no-mans-sky",
+    "name": "No Man's Sky",
+    "url": "https://saveeditors.org/games/no-mans-sky/",
+    "developer": "Hello Games",
+    "released": "2016",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\HelloGames\\NMS\\st_<SteamID>\\"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\HelloGames.NoMansSky_<id>\\SystemAppData\\wgs\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/275850/pfx/drive_c/users/steamuser/AppData/Roaming/HelloGames/NMS/"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/HelloGames/NMS/"
+      }
+    ],
+    "files": [
+      "save.hg, save2.hg ... (slots)",
+      "mf_save.hg (manifests)",
+      "accountdata.hg"
+    ],
+    "cloud_saves": "Steam Cloud and cross-save can bring back an older save. Load the edited save and save again in game before syncing.",
+    "tools": [
+      {
+        "name": "No Man's Sky Save Editor",
+        "url": "https://github.com/goatfungus/NMSSaveEditor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "goatfungus",
+        "last_updated": "2026-06"
+      }
+    ]
+  },
+  {
+    "slug": "noita",
+    "name": "Noita",
+    "url": "https://saveeditors.org/games/noita/",
+    "developer": "Nolla Games",
+    "released": "2020",
+    "engine": "Own engine",
+    "save_format": "xml",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Nolla_Games_Noita\\save00\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/881100/pfx/drive_c/users/steamuser/AppData/LocalLow/Nolla_Games_Noita/save00/"
+      }
+    ],
+    "files": [
+      "save00\\player.xml",
+      "save00\\world_state.xml",
+      "save00\\world\\*.bin"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/noita/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "Noita Savegame Editor",
+        "url": "https://github.com/Takiro/noita-savegame-editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Takiro",
+        "last_updated": "2025-10"
+      }
+    ]
+  },
+  {
+    "slug": "okami-hd",
+    "name": "Okami HD",
+    "url": "https://saveeditors.org/games/okami-hd/",
+    "developer": "Clover Studio / Capcom",
+    "released": "2017 (PC)",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\587620\\remote\\"
+      }
+    ],
+    "files": [
+      "Steam\\userdata\\<id>\\587620\\remote\\"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Origin Editor",
+        "url": "https://github.com/Shintensu/OriginEdit",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Shintensu",
+        "last_updated": "2025-03"
+      }
+    ]
+  },
+  {
+    "slug": "oxygen-not-included",
+    "name": "Oxygen Not Included",
+    "url": "https://saveeditors.org/games/oxygen-not-included/",
+    "developer": "Klei Entertainment",
+    "released": "2019",
+    "engine": "Unity",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Klei\\OxygenNotIncluded\\save_files\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/unity.Klei.Oxygen Not Included/save_files/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/Klei/Oxygen Not Included/save_files/"
+      }
+    ],
+    "files": [
+      "save_files\\<colony>\\<colony>.sav"
+    ],
+    "cloud_saves": "Colonies saved to the cloud live in cloud_save_files, not save_files. Edit the file in the folder the game actually loads.",
+    "tools": [
+      {
+        "name": "Duplicity",
+        "url": "https://github.com/RoboPhred/oni-duplicity",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Web (browser)",
+        "author": "RoboPhred",
+        "last_updated": "2024-04"
+      }
+    ]
+  },
+  {
+    "slug": "phantom-blade-zero",
+    "name": "Phantom Blade Zero",
+    "url": "https://saveeditors.org/games/phantom-blade-zero/",
+    "developer": "S-GAME Studio",
+    "released": "Oct 2026",
+    "engine": "Unreal Engine 5",
+    "save_format": "PBZS (encrypted)",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows (Steam)",
+        "path": "<Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<SteamID64>\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/common/PBZ/ProjectPBZ/Saved/SaveGames/Steam/<SteamID64>/"
+      }
+    ],
+    "files": [],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "SaveSmith",
+        "url": "https://www.nexusmods.com/phantombladezero/mods/365",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Windows)",
+        "author": "gundamff",
+        "last_updated": "2026-11-19"
+      },
+      {
+        "name": "PBZ Editor – Inventory and Save Editor",
+        "url": "https://www.nexusmods.com/phantombladezero/mods/301",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Windows x64)",
+        "author": "PBZ Editor contributors",
+        "last_updated": "2026-11-01"
+      },
+      {
+        "name": "Phantom Blade 0 Save Manager",
+        "url": "https://www.nexusmods.com/phantombladezero/mods/661",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Windows, Mac)",
+        "author": "ChunkyJustice",
+        "last_updated": "2026-11-07"
+      }
+    ]
+  },
+  {
+    "slug": "pillars-of-eternity",
+    "name": "Pillars of Eternity",
+    "url": "https://saveeditors.org/games/pillars-of-eternity/",
+    "developer": "Obsidian Entertainment",
+    "released": "2015",
+    "engine": "Unity",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Saved Games\\Pillars of Eternity\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Pillars of Eternity/Saved Games/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/PillarsOfEternity/SavedGames/"
+      }
+    ],
+    "files": [
+      "<name>.savegame"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Eternity Keeper",
+        "url": "https://github.com/ktully/eternity-keeper",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "ktully",
+        "last_updated": "2020-11"
+      }
+    ]
+  },
+  {
+    "slug": "pizza-tower",
+    "name": "Pizza Tower",
+    "url": "https://saveeditors.org/games/pizza-tower/",
+    "developer": "Tour De Pizza",
+    "released": "2023",
+    "engine": "GameMaker",
+    "save_format": "ini",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\PizzaTower_GM2\\saves\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/2231450/pfx/drive_c/users/steamuser/AppData/Roaming/PizzaTower_GM2/saves/"
+      }
+    ],
+    "files": [
+      "saves\\saveData1.ini",
+      "saves\\saveData2.ini",
+      "saves\\saveData3.ini"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/pizza-tower/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "renpy-games",
+    "name": "Ren'Py Games",
+    "url": "https://saveeditors.org/games/renpy-games/",
+    "developer": "the individual game developers (engine by Tom Rothamel and contributors)",
+    "released": "Ren'Py 2004 onward",
+    "engine": "Ren'Py",
+    "save_format": "renpy",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\RenPy\\<game-id>\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/RenPy/<game-id>/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.renpy/<game-id>/"
+      },
+      {
+        "platform": "Android",
+        "path": "Android/data/<package>/files/saves/"
+      }
+    ],
+    "files": [
+      "1-1-LT1.save",
+      "persistent"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "Ren'Py Save Editor",
+        "url": "https://github.com/ricardol96/renpy_save_editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "ricardol96",
+        "last_updated": "2026-08"
+      }
+    ]
+  },
+  {
+    "slug": "rimworld",
+    "name": "RimWorld",
+    "url": "https://saveeditors.org/games/rimworld/",
+    "developer": "Ludeon Studios",
+    "released": "2018",
+    "engine": "Unity",
+    "save_format": "xml",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\Ludeon Studios\\RimWorld by Ludeon Studios\\Saves\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/RimWorld/Saves/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/Ludeon Studios/RimWorld by Ludeon Studios/Saves/"
+      }
+    ],
+    "files": [
+      "Saves\\<colony>.rws"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/rimworld/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "risk-of-rain-2",
+    "name": "Risk of Rain 2",
+    "url": "https://saveeditors.org/games/risk-of-rain-2/",
+    "developer": "Hopoo Games / Gearbox",
+    "released": "2020",
+    "engine": "Unity",
+    "save_format": "xml",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\632360\\remote\\UserProfiles\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/userdata/<SteamID>/632360/remote/UserProfiles/"
+      }
+    ],
+    "files": [
+      "UserProfiles\\<GUID>.xml"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/risk-of-rain-2/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "rpg-maker-games",
+    "name": "RPG Maker Games",
+    "url": "https://saveeditors.org/games/rpg-maker-games/",
+    "developer": "the individual game developers (engine by Gotcha Gotcha Games / Kadokawa)",
+    "released": "MV 2015, MZ 2020",
+    "engine": "RPG Maker",
+    "save_format": "rpgsave-mv",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "<game folder>\\www\\save\\file1.rpgsave"
+      },
+      {
+        "platform": "Windows",
+        "path": "<game folder>\\save\\file1.rmmzsave"
+      },
+      {
+        "platform": "macOS",
+        "path": "<Game>.app/Contents/Resources/app.nw/save/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/common/<game>/www/save/"
+      }
+    ],
+    "files": [
+      "file1.rpgsave",
+      "file1.rmmzsave",
+      "global.rpgsave",
+      "config.rpgsave"
+    ],
+    "cloud_saves": "If the game uses Steam Cloud, Steam can restore the old fileN.rpgsave after you replace it. Turn off Steam Cloud for the game while you edit.",
+    "tools": [
+      {
+        "name": "RPG Maker MV / MZ Save Editor",
+        "url": "https://saveeditors.org/games/rpg-maker-games/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "sekiro-shadows-die-twice",
+    "name": "Sekiro: Shadows Die Twice",
+    "url": "https://saveeditors.org/games/sekiro-shadows-die-twice/",
+    "developer": "FromSoftware",
+    "released": "2019",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\Sekiro\\<SteamID64>\\S0000.sl2"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/814380/pfx/drive_c/users/steamuser/AppData/Roaming/Sekiro/<SteamID64>/S0000.sl2"
+      }
+    ],
+    "files": [
+      "S0000.sl2"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "Sekiro Save Editor",
+        "url": "https://github.com/alfizari/Sekiro-Save-Editor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "alfizari",
+        "last_updated": "2026-08"
+      }
+    ]
+  },
+  {
+    "slug": "slay-the-spire",
+    "name": "Slay the Spire",
+    "url": "https://saveeditors.org/games/slay-the-spire/",
+    "developer": "Mega Crit",
+    "released": "2019",
+    "engine": "Java / libGDX",
+    "save_format": "base64",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "<Steam>\\steamapps\\common\\SlayTheSpire\\saves\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "SlayTheSpire.app/Contents/Resources/saves/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/common/SlayTheSpire/saves/"
+      }
+    ],
+    "files": [
+      "saves\\IRONCLAD.autosave",
+      "saves\\THE_SILENT.autosave",
+      "preferences\\STSPlayer"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/slay-the-spire/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "star-wars-kotor",
+    "name": "Star Wars: Knights of the Old Republic",
+    "url": "https://saveeditors.org/games/star-wars-kotor/",
+    "developer": "BioWare",
+    "released": "2003",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "<Steam>\\steamapps\\common\\swkotor\\saves\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Knights of the Old Republic/saves/"
+      }
+    ],
+    "files": [
+      "saves\\<number> - <name>\\SAVEGAME.sav",
+      "saves\\<number> - <name>\\PARTYTABLE.res",
+      "saves\\<number> - <name>\\GLOBALVARS.res"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "KotOR Savegame Editor (KSE)",
+        "url": "https://github.com/nadrino/kotor-savegame-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "nadrino",
+        "last_updated": "2025-07"
+      },
+      {
+        "name": "SotOR: Saves of the Old Republic",
+        "url": "https://github.com/StarfishXeno/sotor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "StarfishXeno",
+        "last_updated": "2024-11"
+      }
+    ]
+  },
+  {
+    "slug": "kotor-2-the-sith-lords",
+    "name": "Star Wars: Knights of the Old Republic II - The Sith Lords",
+    "url": "https://saveeditors.org/games/kotor-2-the-sith-lords/",
+    "developer": "Obsidian Entertainment",
+    "released": "2005",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "<Steam>\\steamapps\\common\\Knights of the Old Republic II\\saves\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Star Wars Knights of the Old Republic II/saves/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/aspyr-media/kotor2/saves/"
+      }
+    ],
+    "files": [
+      "saves\\<number> - <name>\\SAVEGAME.sav",
+      "saves\\<number> - <name>\\PARTYTABLE.res",
+      "saves\\<number> - <name>\\GLOBALVARS.res"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "SotOR: Saves of the Old Republic",
+        "url": "https://github.com/StarfishXeno/sotor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "StarfishXeno",
+        "last_updated": "2024-11"
+      },
+      {
+        "name": "KotOR Savegame Editor (KSE)",
+        "url": "https://github.com/nadrino/kotor-savegame-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "nadrino",
+        "last_updated": "2025-07"
+      }
+    ]
+  },
+  {
+    "slug": "stardew-valley",
+    "name": "Stardew Valley",
+    "url": "https://saveeditors.org/games/stardew-valley/",
+    "developer": "ConcernedApe",
+    "released": "2016",
+    "engine": "MonoGame / XNA",
+    "save_format": "xml",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%APPDATA%\\StardewValley\\Saves\\<FarmName>_<id>\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/.config/StardewValley/Saves/<FarmName>_<id>/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/StardewValley/Saves/<FarmName>_<id>/"
+      },
+      {
+        "platform": "Android",
+        "path": "Android/data/com.chucklefish.stardewvalley/files/Saves/"
+      }
+    ],
+    "files": [
+      "<FarmName>_<id>",
+      "SaveGameInfo"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/stardew-valley/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "CJB Cheats Menu",
+        "url": "https://www.nexusmods.com/stardewvalley/mods/4",
+        "ours": false,
+        "status": "Works",
+        "type": "Mod",
+        "author": "CJBok",
+        "last_updated": "2026-05"
+      }
+    ]
+  },
+  {
+    "slug": "stellaris",
+    "name": "Stellaris",
+    "url": "https://saveeditors.org/games/stellaris/",
+    "developer": "Paradox Development Studio",
+    "released": "2016",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\Paradox Interactive\\Stellaris\\save games\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Documents/Paradox Interactive/Stellaris/save games/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Paradox Interactive/Stellaris/save games/"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%USERPROFILE%\\Documents\\Paradox Interactive\\Stellaris GamePass\\save games\\"
+      }
+    ],
+    "files": [
+      "save games\\<empire>\\<date>.sav",
+      "save games\\<empire>\\autosave_<date>.sav"
+    ],
+    "cloud_saves": "If you use cloud saves, make sure the file you edit is the local copy in this folder, and that the game does not sync an older version over it.",
+    "tools": [
+      {
+        "name": "StellarisSaveEditor",
+        "url": "https://github.com/Taharez/StellarisSaveEditor",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "Taharez",
+        "last_updated": "2024-01"
+      }
+    ]
+  },
+  {
+    "slug": "terraria",
+    "name": "Terraria",
+    "url": "https://saveeditors.org/games/terraria/",
+    "developer": "Re-Logic",
+    "released": "2011",
+    "engine": "MonoGame / XNA",
+    "save_format": "encrypted",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\Terraria\\Players\\ and \\Worlds\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Terraria/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Terraria/Players/ and Worlds/"
+      }
+    ],
+    "files": [
+      "Players\\<name>.plr",
+      "Worlds\\<world>.wld"
+    ],
+    "cloud_saves": "Characters and worlds marked as cloud saves live in Steam userdata, not in Documents. Move them to local in the game's menu (the cloud icon) before editing.",
+    "tools": [
+      {
+        "name": "TEdit (Terraria Map Editor)",
+        "url": "https://github.com/TEdit/Terraria-Map-Editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "TEdit contributors",
+        "last_updated": "2026-11"
+      }
+    ]
+  },
+  {
+    "slug": "the-binding-of-isaac-rebirth",
+    "name": "The Binding of Isaac: Rebirth",
+    "url": "https://saveeditors.org/games/the-binding-of-isaac-rebirth/",
+    "developer": "Nicalis / Edmund McMillen",
+    "released": "2014",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\250900\\remote\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/Binding of Isaac Rebirth/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/binding of isaac rebirth/"
+      }
+    ],
+    "files": [
+      "rep_persistentgamedata1.dat",
+      "rep_persistentgamedata2.dat",
+      "rep_persistentgamedata3.dat"
+    ],
+    "cloud_saves": "Whether Isaac reads the Steam userdata folder or Documents depends on SteamCloud in options.ini. Edit the file in the folder the game actually uses, with Steam Cloud off while you edit.",
+    "tools": [
+      {
+        "name": "isaac-save-edit-script",
+        "url": "https://github.com/jamesthejellyfish/isaac-save-edit-script",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "jamesthejellyfish",
+        "last_updated": "2024-02"
+      }
+    ]
+  },
+  {
+    "slug": "the-blood-of-dawnwalker",
+    "name": "The Blood of Dawnwalker",
+    "url": "https://saveeditors.org/games/the-blood-of-dawnwalker/",
+    "developer": "Rebel Wolves",
+    "released": "Sep 2026",
+    "engine": "Unreal Engine 5",
+    "save_format": "DSAV (Oodle-compressed)",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows (Steam, Microsoft Store)",
+        "path": "%LOCALAPPDATA%\\Dawnwalker\\Saved\\SaveGames\\"
+      },
+      {
+        "platform": "Windows (GOG)",
+        "path": "%LOCALAPPDATA%\\Dawnwalker\\Saved\\GOGSaveGames\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/3751260/pfx/drive_c/users/steamuser/AppData/Local/Dawnwalker/Saved/SaveGames/"
+      }
+    ],
+    "files": [
+      "ManualSave0.sav",
+      "ManualSave0.meta",
+      "ManualSave0.png",
+      "Autosave0",
+      "Autosave1",
+      "RebelSettings.sav"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "DwSav – Dawnwalker Save Editor",
+        "url": "https://www.nexusmods.com/thebloodofdawnwalker/mods/285",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Windows x64)",
+        "author": "Crimsab",
+        "last_updated": "2026-11-21"
+      },
+      {
+        "name": "The Blood of Dawnwalker Save Editor",
+        "url": "https://www.nexusmods.com/thebloodofdawnwalker/mods/675",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Windows x64)",
+        "author": "gam3f0rg3",
+        "last_updated": "2026-10-26"
+      },
+      {
+        "name": "Blood of Dawnwalker Save Editor",
+        "url": "https://www.nexusmods.com/thebloodofdawnwalker/mods/43",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app (Windows)",
+        "author": "FullTimePatriot",
+        "last_updated": "2026-09-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-elder-scrolls-iv-oblivion",
+    "name": "The Elder Scrolls IV: Oblivion",
+    "url": "https://saveeditors.org/games/the-elder-scrolls-iv-oblivion/",
+    "developer": "Bethesda Game Studios",
+    "released": "2006",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\Oblivion\\Saves\\"
+      }
+    ],
+    "files": [
+      "Saves\\Save <number> - <name>.ess"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "OSE - Oblivion Save Editor",
+        "url": "https://github.com/grahame-student/OSE",
+        "ours": false,
+        "status": "Not verified",
+        "type": "Desktop app",
+        "author": "grahame-student",
+        "last_updated": "2013-11"
+      }
+    ]
+  },
+  {
+    "slug": "the-planet-crafter",
+    "name": "The Planet Crafter",
+    "url": "https://saveeditors.org/games/the-planet-crafter/",
+    "developer": "Miju Games",
+    "released": "2024",
+    "engine": "Unity",
+    "save_format": "text",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\MijuGames\\Planet Crafter\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/1284190/pfx/drive_c/users/steamuser/AppData/LocalLow/MijuGames/Planet Crafter/"
+      }
+    ],
+    "files": [
+      "Survival-0.json",
+      "Casual-1.json",
+      "..."
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/the-planet-crafter/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "The Planet Crafter Editor",
+        "url": "https://github.com/Kartones/the-planet-crafter-savegame-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "Kartones",
+        "last_updated": "2025-06"
+      }
+    ]
+  },
+  {
+    "slug": "titan-quest-anniversary-edition",
+    "name": "Titan Quest Anniversary Edition",
+    "url": "https://saveeditors.org/games/titan-quest-anniversary-edition/",
+    "developer": "Iron Lore Entertainment / THQ Nordic",
+    "released": "2016",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\Documents\\My Games\\Titan Quest - Immortal Throne\\SaveData\\"
+      }
+    ],
+    "files": [
+      "SaveData\\Main\\_<character>\\Player.chr"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "TQVaultAE",
+        "url": "https://github.com/EtienneLamoureux/TQVaultAE",
+        "ours": false,
+        "status": "Works",
+        "type": "Desktop app",
+        "author": "EtienneLamoureux",
+        "last_updated": "2026-06"
+      }
+    ]
+  },
+  {
+    "slug": "undertale",
+    "name": "Undertale",
+    "url": "https://saveeditors.org/games/undertale/",
+    "developer": "Toby Fox",
+    "released": "2015",
+    "engine": "GameMaker",
+    "save_format": "text",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\UNDERTALE\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/com.tobyfox.undertale/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/UNDERTALE/"
+      }
+    ],
+    "files": [
+      "file0",
+      "file9",
+      "undertale.ini"
+    ],
+    "cloud_saves": "Steam Cloud keeps copies in Steam\\userdata\\<id>\\391540\\remote. Turn cloud sync off while editing, or Steam may put the old file back.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/undertale/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "Undertale Save Editor",
+        "url": "https://github.com/Cofeiini/UndertaleSaveEditor",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "Cofeiini",
+        "last_updated": "2026-10"
+      },
+      {
+        "name": "Flowey's Time Machine",
+        "url": "https://github.com/crumblingstatue/FloweysTimeMachine",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "crumblingstatue",
+        "last_updated": "2022-06"
+      }
+    ]
+  },
+  {
+    "slug": "unity-games",
+    "name": "Unity Games",
+    "url": "https://saveeditors.org/games/unity-games/",
+    "developer": "the individual game developers (engine by Unity Technologies)",
+    "released": "2005 onward",
+    "engine": "Unity",
+    "save_format": "json",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\<Company>\\<Game>\\"
+      },
+      {
+        "platform": "macOS",
+        "path": "~/Library/Application Support/<Company>/<Game>/"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/<Company>/<Game>/"
+      }
+    ],
+    "files": [
+      "*.json",
+      "*.sav",
+      "*.dat",
+      "*.es3",
+      "PlayerPrefs (registry)"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/unity-games/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "unreal-engine-games",
+    "name": "Unreal Engine Games",
+    "url": "https://saveeditors.org/games/unreal-engine-games/",
+    "developer": "the individual game developers (engine by Epic Games)",
+    "released": "UE4 2014, UE5 2022",
+    "engine": "Unreal Engine",
+    "save_format": "gvas",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%LOCALAPPDATA%\\<GameProjectName>\\Saved\\SaveGames\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/steamapps/compatdata/<AppID>/pfx/drive_c/users/steamuser/AppData/Local/<Game>/Saved/SaveGames/"
+      }
+    ],
+    "files": [
+      "*.sav"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "uesave",
+        "url": "https://github.com/trumank/uesave",
+        "ours": false,
+        "status": "Works",
+        "type": "Command line",
+        "author": "trumank",
+        "last_updated": "2026-04"
+      }
+    ]
+  },
+  {
+    "slug": "valheim",
+    "name": "Valheim",
+    "url": "https://saveeditors.org/games/valheim/",
+    "developer": "Iron Gate Studio",
+    "released": "2021",
+    "engine": "Unity",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "%USERPROFILE%\\AppData\\LocalLow\\IronGate\\Valheim\\characters_local\\ and worlds_local\\"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.config/unity3d/IronGate/Valheim/characters_local/"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\CoffeeStainStudios.Valheim_<id>\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "characters_local\\<name>.fch",
+      "worlds_local\\<world>.db",
+      "worlds_local\\<world>.fwl"
+    ],
+    "cloud_saves": "Valheim stores Steam Cloud characters and worlds separately from local ones. Move a character to local storage in the character menu before editing, or your changes go to the copy the game does not load.",
+    "tools": [
+      {
+        "name": "Valheim Character Editor",
+        "url": "https://github.com/byt3m/Valheim-Character-Editor",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Desktop app",
+        "author": "byt3m",
+        "last_updated": "2021-10"
+      }
+    ]
+  },
+  {
+    "slug": "vampire-survivors",
+    "name": "Vampire Survivors",
+    "url": "https://saveeditors.org/games/vampire-survivors/",
+    "developer": "poncle",
+    "released": "2022",
+    "engine": "Unity",
+    "save_format": "json",
+    "edit_in_browser": true,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\1794680\\remote\\SaveData"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\poncle.VampireSurvivors_9pv5cyp4vwdsr\\SystemAppData\\wgs\\<user-id>"
+      },
+      {
+        "platform": "Steam Deck / Linux",
+        "path": "~/.local/share/Steam/userdata/<SteamID>/1794680/remote/SaveData"
+      }
+    ],
+    "files": [
+      "SaveData"
+    ],
+    "cloud_saves": "Steam Cloud syncs this save. If Steam restores the old file after you edit, turn off Steam Cloud for the game (Library, right-click, Properties, General) while you edit, load the edited save once, then turn it back on and keep the local files.",
+    "tools": [
+      {
+        "name": "JSON / XML / Base64 Save Editor",
+        "url": "https://saveeditors.org/games/vampire-survivors/",
+        "ours": true,
+        "status": "Ours (in browser)",
+        "type": "Web (browser)",
+        "author": "Save Editors",
+        "last_updated": ""
+      },
+      {
+        "name": "vampire-survivors-savegame-editor",
+        "url": "https://github.com/Kartones/vampire-survivors-savegame-editor",
+        "ours": false,
+        "status": "Works",
+        "type": "Command line",
+        "author": "Kartones",
+        "last_updated": "2026-05"
+      }
+    ]
+  },
+  {
+    "slug": "xenoblade-chronicles-3",
+    "name": "Xenoblade Chronicles 3",
+    "url": "https://saveeditors.org/games/xenoblade-chronicles-3/",
+    "developer": "Monolith Soft",
+    "released": "2022",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Switch",
+        "path": "Xenoblade Chronicles 3 save data (bf3system00.sav and the game slots)"
+      },
+      {
+        "platform": "Eden / yuzu-based emulators",
+        "path": "nand/user/save/0000000000000000/<user ID>/010074F013262000"
+      },
+      {
+        "platform": "Steam Deck (EmuDeck, Ryujinx)",
+        "path": "/home/deck/.config/Ryujinx/bis/user/save"
+      }
+    ],
+    "files": [
+      "bf3system00.sav",
+      "game save slots"
+    ],
+    "cloud_saves": "",
+    "tools": [
+      {
+        "name": "Recordkeeper",
+        "url": "https://github.com/roccodev/recordkeeper",
+        "ours": false,
+        "status": "Works",
+        "type": "Web (browser)",
+        "author": "roccodev",
+        "last_updated": "2024-08"
+      },
+      {
+        "name": "Xenoblade3 Save Editor",
+        "url": "https://github.com/turtle-insect/Xenoblade3",
+        "ours": false,
+        "status": "Outdated",
+        "type": "Windows (.NET 6)",
+        "author": "turtle-insect",
+        "last_updated": ""
+      }
+    ]
+  },
+  {
+    "slug": "yakuza-0",
+    "name": "Yakuza 0",
+    "url": "https://saveeditors.org/games/yakuza-0/",
+    "developer": "Ryu Ga Gotoku Studio",
+    "released": "2018 (PC)",
+    "engine": "Own engine",
+    "save_format": "binary",
+    "edit_in_browser": false,
+    "paths": [
+      {
+        "platform": "Windows",
+        "path": "C:\\Program Files (x86)\\Steam\\userdata\\<SteamID>\\638970\\remote\\"
+      },
+      {
+        "platform": "Xbox / Game Pass PC",
+        "path": "%LOCALAPPDATA%\\Packages\\SEGAofAmericaInc.Yakuza0PC_s751p9cej88mt\\SystemAppData\\wgs\\"
+      }
+    ],
+    "files": [
+      "SaveData0000.sav",
+      "SaveData0001.sav",
+      "..."
+    ],
+    "cloud_saves": "Steam Cloud syncs these files and tracks them in remotecache.vdf one folder up. Turn Steam Cloud off for the game while you edit; the editor updates remotecache.vdf, but the author never tested it with cloud saves on.",
+    "tools": [
+      {
+        "name": "y0-cli-save",
+        "url": "https://github.com/apocalyptech/y0-cli-save",
+        "ours": false,
+        "status": "Works",
+        "type": "Command line",
+        "author": "apocalyptech",
+        "last_updated": "2022-07"
+      }
+    ]
+  }
+]

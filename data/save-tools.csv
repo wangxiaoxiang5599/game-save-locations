@@ -1,0 +1,106 @@
+game,slug,tool,url,status,type,author,last_updated
+Balatro,balatro,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/balatro/,Ours (in browser),Web (browser),Save Editors,
+Balatro,balatro,BalatroSaveEditor,https://github.com/TeddyHuang-00/BalatroSaveEditor,Not verified,Command line,TeddyHuang-00,2025-03
+Baldur's Gate 3,baldurs-gate-3,LSLib (ConverterApp / Divine),https://github.com/Norbyte/lslib,Works,Desktop app,Norbyte,2026-03
+Baldur's Gate II: Enhanced Edition,baldurs-gate-2-enhanced-edition,JSEE Keeper,https://github.com/bitumin/jseekeeper,Not verified,Web (browser),bitumin,2022-01
+Baldur's Gate II: Enhanced Edition,baldurs-gate-2-enhanced-edition,EE Keeper (Qt port),https://github.com/konserw/eekeeper-qt,Not verified,Desktop app,konserw,2024-05
+Baldur's Gate: Enhanced Edition,baldurs-gate-enhanced-edition,EE Keeper (Qt port),https://github.com/konserw/eekeeper-qt,Not verified,Desktop app,konserw,2024-05
+Bloodborne,bloodborne,Bloodborne Save Editor,https://github.com/Noxde/Bloodborne-save-editor,Works,Desktop app,Noxde,2026-11
+Borderlands 4,borderlands-4,Borderlands 4 Save Utility,https://github.com/glacierpiece/borderlands-4-save-utility,Not verified,Command line,glacierpiece,2025-09
+Borderlands 4,borderlands-4,Borderlands 4 Save Editor,https://github.com/superexboom/Borderlands4-SaveEditor,Not verified,Desktop app,superexboom,2026-10
+Brotato,brotato,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/brotato/,Ours (in browser),Web (browser),Save Editors,
+Celeste,celeste,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/celeste/,Ours (in browser),Web (browser),Save Editors,
+Cult of the Lamb,cult-of-the-lamb,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/cult-of-the-lamb/,Ours (in browser),Web (browser),Save Editors,
+Cult of the Lamb,cult-of-the-lamb,cotl-save-editor,https://github.com/Khaomi/cotl-save-editor,Not verified,Web (browser),Khaomi,2025-07
+Cuphead,cuphead,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/cuphead/,Ours (in browser),Web (browser),Save Editors,
+Cuphead,cuphead,Dr. Kahl's Time Machine,https://github.com/GeopJr/DrKahls-Time-Machine,Outdated,Web (browser),GeopJr,2022-07
+Cyberpunk 2077,cyberpunk-2077,Cyber Engine Tweaks,https://github.com/maximegmd/CyberEngineTweaks,Works,Mod,maximegmd and contributors,2026-11
+Cyberpunk 2077,cyberpunk-2077,CyberCAT,https://github.com/Deweh/CyberCAT,Outdated,Desktop app,Deweh,2021-06
+Darkest Dungeon,darkest-dungeon,Darkest Dungeon Save Editor,https://github.com/robojumper/DarkestDungeonSaveEditor,Works,Desktop app,robojumper,2026-03
+Dave the Diver,dave-the-diver,DaveSaveEd,https://github.com/FNGarvin/DaveSaveEd,Not verified,Desktop app,FNGarvin,2026-07
+Dead Space (2008),dead-space,Dead Space PC Save Editor,https://github.com/malkhal/Dead-Space-PC-Save-Editor,Not verified,Desktop app,malkhal,2022-12
+Dead Space 2,dead-space-2,Dead Space 2 PC Save Editor,https://github.com/VakhtinAndrey/Dead-Space-2-PC-Save-Editor,Works,Desktop app,VakhtinAndrey,2023-07
+Deltarune,deltarune,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/deltarune/,Ours (in browser),Web (browser),Save Editors,
+Deltarune,deltarune,Tenna Editor,https://tennaproject.com/,Not verified,Web (browser),Tenna Project,2026-11 (0.17.0)
+Disco Elysium,disco-elysium,Disco Elysium Save Editor,https://github.com/Adversarian/disco-elysium-save-editor,Not verified,Desktop app,Adversarian,2026-09
+Divinity: Original Sin 2,divinity-original-sin-2,LSLib (ConverterApp / Divine),https://github.com/Norbyte/lslib,Works,Desktop app,Norbyte,2026-03
+Dragon Quest Builders 2,dragon-quest-builders-2,DQB2 save editor,https://github.com/turtle-insect/DQB2,Works,Desktop app,turtle-insect,2026-11
+Dragon Quest Builders 2,dragon-quest-builders-2,DQB2 Island Editor,https://github.com/Sapphire645/DQB2IslandEditor,Not verified,Desktop app,Sapphire645,2026-11
+Enshrouded,enshrouded,Enshrouded Save Editor,https://www.nexusmods.com/enshrouded/mods/244,Not verified,Desktop app,MrAmadis,2026-10
+Fallout Shelter,fallout-shelter,Fallout Shelter Save Editor (web),https://github.com/dneverson/fallout-shelter-save-editor,Works,Web (browser),dneverson,2026-11
+Fallout Shelter,fallout-shelter,FSSE,https://github.com/robot9706/FSSE,Outdated,Desktop app,robot9706,2019-04
+Final Fantasy VII,final-fantasy-vii,Black Chocobo,https://github.com/sithlord48/blackchocobo,Works,Desktop app,sithlord48,2026-03
+FTL: Faster Than Light,ftl-faster-than-light,FTL Profile Editor,https://github.com/Vhati/ftl-profile-editor,Works,Desktop app,Vhati,2021-08
+Graveyard Keeper,graveyard-keeper,Graveyard Keeper Savefile Editor,https://github.com/NetroScript/Graveyard-Keeper-Savefile-Editor,Works,Desktop app,NetroScript,2026-11
+Graveyard Keeper 2,graveyard-keeper-2,Graveyard Keeper 2 Save Editor,https://github.com/NetroScript/graveyard-keeper-2-savegame-editor,Works,Web (browser),NetroScript,2026-11
+Grim Dawn,grim-dawn,gd-edit (maintained fork),https://github.com/GrimDawn-max/gd-edit,Works,Command line,GrimDawn-max,2026-11
+Hades,hades,Hades Save Editor,https://github.com/zsennenga/hades_save_editor,Not verified,Desktop app,zsennenga,2024-02
+Hollow Knight,hollow-knight,Hollow Knight Save Editor,https://saveeditors.org/games/hollow-knight/,Ours (in browser),Web (browser),Save Editors,
+Hollow Knight,hollow-knight,Hollow (online save editor),https://github.com/bloodorca/hollow,Works,Web (browser),bloodorca,2019-06
+Hollow Knight,hollow-knight,Hollow Knight Completion Check,https://github.com/ReznoRMichael/hollow-knight-completion-check,Works,Web (browser),ReznoRMichael,2025-10
+Hollow Knight,hollow-knight,Hollow Knight Save Manager,https://github.com/KayDeeTee/Hollow-Knight-SaveManager,Outdated,Desktop app,KayDeeTee,2019-03
+Hollow Knight: Silksong,hollow-knight-silksong,Silksong Save Editor,https://github.com/moeakwak/silksong-save-editor,Not verified,Web (browser),moeakwak,2025-09
+HoloCure - Save the Fans!,holocure,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/holocure/,Ours (in browser),Web (browser),Save Editors,
+HoloCure - Save the Fans!,holocure,HoloCure Save Editor,https://github.com/Rosian-Dev/HoloCure-Save-Editor,Not verified,Desktop app (Python),Rosian-Dev,2026-06
+HoloCure - Save the Fans!,holocure,HoloCureManager,https://github.com/rnveach/HoloCureManager,Not verified,Command line,rnveach,2025-12
+HoloCure - Save the Fans!,holocure,HoloCure Save Tool,https://github.com/aclich/Holocure_save_editor,Outdated,Desktop app,aclich,2022-09
+Inscryption,inscryption,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/inscryption/,Ours (in browser),Web (browser),Save Editors,
+Inscryption,inscryption,Inscryption Save Editor,https://github.com/jlcrochet/inscryption_save_editor,Not verified,Web (browser),jlcrochet,2026-09
+Into the Breach,into-the-breach,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/into-the-breach/,Ours (in browser),Web (browser),Save Editors,
+Kingdom Two Crowns,kingdom-two-crowns,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/kingdom-two-crowns/,Ours (in browser),Web (browser),Save Editors,
+Kingdom Two Crowns,kingdom-two-crowns,ktc-edit,https://github.com/lxwiq/ktc-edit,Works,Desktop app,lxwiq,2026-10
+Mass Effect Legendary Edition,mass-effect-legendary-edition,Trilogy Save Editor,https://github.com/KarlitosVII/trilogy-save-editor,Works,Desktop app,KarlitosVII,2023-08
+Mewgenics,mewgenics,Mewgenics Save Editor (web),https://github.com/michael-trinity/mewgenics-savegame-editor,Not verified,Web (browser),michael-trinity,2026-03
+Mewgenics,mewgenics,Mewgenics Save Editor (CLI),https://github.com/accessiblefish/mewgenics-save-editor,Not verified,Command line,accessiblefish,2026-06
+Monster Hunter Stories 2: Wings of Ruin,monster-hunter-stories-2,MHS2 Save Tools,https://github.com/AsteriskAmpersand/MHST2-Save-Tools,Works,Desktop app,AsteriskAmpersand,2021-08
+Monster Hunter Stories 2: Wings of Ruin,monster-hunter-stories-2,Monster Hunter Stories 2 editor,https://github.com/turtle-insect/MonsterHunterStories2,Not verified,Desktop app,turtle-insect,2026-05
+Monster Hunter Stories 2: Wings of Ruin,monster-hunter-stories-2,mhst2-save-editor,https://github.com/Fexty12573/mhst2-save-editor,Not verified,Desktop app,Fexty12573,2021-09
+Need for Speed Underground 2,need-for-speed-underground-2,Need for Speed Underground 2 Save Editor,https://saveeditors.org/games/need-for-speed-underground-2/,Ours (in browser),Web (browser),Save Editors,
+Need for Speed Underground 2,need-for-speed-underground-2,NFS Underground 2 Save Editor (web),https://github.com/Starladdey/nfsu2-save-editor,Works,Web (browser),Starladdey,2026-11
+Need for Speed Underground 2,need-for-speed-underground-2,NFSU2 Save Editor V2,https://github.com/matheusdmm/NFSU2SaveEditorV2,Not verified,Desktop app,matheusdmm,2026-04
+Neverwinter Nights 2: Enhanced Edition,neverwinter-nights-2-enhanced-edition,NWN2 Enhanced Edition Save Editor,https://github.com/Micromanner/nwn2-ee-save-editor,Works,Desktop app,Micromanner,2026-10
+NieR:Automata,nier-automata,NieR:Automata editor,https://github.com/CensoredUsername/Nier-Automata-editor,Not verified,Desktop app,CensoredUsername,2017-07
+NieR:Automata,nier-automata,NieR:Automata SteamID64 Editor,https://github.com/Aemony/NieRAutomata-SteamID64-Editor,Not verified,Desktop app,Aemony,2018-02
+No Man's Sky,no-mans-sky,No Man's Sky Save Editor,https://github.com/goatfungus/NMSSaveEditor,Works,Desktop app,goatfungus,2026-06
+Noita,noita,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/noita/,Ours (in browser),Web (browser),Save Editors,
+Noita,noita,Noita Savegame Editor,https://github.com/Takiro/noita-savegame-editor,Not verified,Desktop app,Takiro,2025-10
+Okami HD,okami-hd,Origin Editor,https://github.com/Shintensu/OriginEdit,Not verified,Desktop app,Shintensu,2025-03
+Oxygen Not Included,oxygen-not-included,Duplicity,https://github.com/RoboPhred/oni-duplicity,Not verified,Web (browser),RoboPhred,2024-04
+Phantom Blade Zero,phantom-blade-zero,SaveSmith,https://www.nexusmods.com/phantombladezero/mods/365,Not verified,Desktop app (Windows),gundamff,2026-11-19
+Phantom Blade Zero,phantom-blade-zero,PBZ Editor – Inventory and Save Editor,https://www.nexusmods.com/phantombladezero/mods/301,Not verified,Desktop app (Windows x64),PBZ Editor contributors,2026-11-01
+Phantom Blade Zero,phantom-blade-zero,Phantom Blade 0 Save Manager,https://www.nexusmods.com/phantombladezero/mods/661,Not verified,"Desktop app (Windows, Mac)",ChunkyJustice,2026-11-07
+Pillars of Eternity,pillars-of-eternity,Eternity Keeper,https://github.com/ktully/eternity-keeper,Not verified,Desktop app,ktully,2020-11
+Pizza Tower,pizza-tower,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/pizza-tower/,Ours (in browser),Web (browser),Save Editors,
+Ren'Py Games,renpy-games,Ren'Py Save Editor,https://github.com/ricardol96/renpy_save_editor,Not verified,Desktop app,ricardol96,2026-08
+RimWorld,rimworld,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/rimworld/,Ours (in browser),Web (browser),Save Editors,
+Risk of Rain 2,risk-of-rain-2,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/risk-of-rain-2/,Ours (in browser),Web (browser),Save Editors,
+RPG Maker Games,rpg-maker-games,RPG Maker MV / MZ Save Editor,https://saveeditors.org/games/rpg-maker-games/,Ours (in browser),Web (browser),Save Editors,
+Sekiro: Shadows Die Twice,sekiro-shadows-die-twice,Sekiro Save Editor,https://github.com/alfizari/Sekiro-Save-Editor,Not verified,Desktop app,alfizari,2026-08
+Slay the Spire,slay-the-spire,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/slay-the-spire/,Ours (in browser),Web (browser),Save Editors,
+Star Wars: Knights of the Old Republic,star-wars-kotor,KotOR Savegame Editor (KSE),https://github.com/nadrino/kotor-savegame-editor,Works,Desktop app,nadrino,2025-07
+Star Wars: Knights of the Old Republic,star-wars-kotor,SotOR: Saves of the Old Republic,https://github.com/StarfishXeno/sotor,Works,Desktop app,StarfishXeno,2024-11
+Star Wars: Knights of the Old Republic II - The Sith Lords,kotor-2-the-sith-lords,SotOR: Saves of the Old Republic,https://github.com/StarfishXeno/sotor,Works,Desktop app,StarfishXeno,2024-11
+Star Wars: Knights of the Old Republic II - The Sith Lords,kotor-2-the-sith-lords,KotOR Savegame Editor (KSE),https://github.com/nadrino/kotor-savegame-editor,Works,Desktop app,nadrino,2025-07
+Stardew Valley,stardew-valley,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/stardew-valley/,Ours (in browser),Web (browser),Save Editors,
+Stardew Valley,stardew-valley,CJB Cheats Menu,https://www.nexusmods.com/stardewvalley/mods/4,Works,Mod,CJBok,2026-05
+Stellaris,stellaris,StellarisSaveEditor,https://github.com/Taharez/StellarisSaveEditor,Not verified,Desktop app,Taharez,2024-01
+Terraria,terraria,TEdit (Terraria Map Editor),https://github.com/TEdit/Terraria-Map-Editor,Works,Desktop app,TEdit contributors,2026-11
+The Binding of Isaac: Rebirth,the-binding-of-isaac-rebirth,isaac-save-edit-script,https://github.com/jamesthejellyfish/isaac-save-edit-script,Not verified,Desktop app,jamesthejellyfish,2024-02
+The Blood of Dawnwalker,the-blood-of-dawnwalker,DwSav – Dawnwalker Save Editor,https://www.nexusmods.com/thebloodofdawnwalker/mods/285,Not verified,Desktop app (Windows x64),Crimsab,2026-11-21
+The Blood of Dawnwalker,the-blood-of-dawnwalker,The Blood of Dawnwalker Save Editor,https://www.nexusmods.com/thebloodofdawnwalker/mods/675,Not verified,Desktop app (Windows x64),gam3f0rg3,2026-10-26
+The Blood of Dawnwalker,the-blood-of-dawnwalker,Blood of Dawnwalker Save Editor,https://www.nexusmods.com/thebloodofdawnwalker/mods/43,Not verified,Desktop app (Windows),FullTimePatriot,2026-09-20
+The Elder Scrolls IV: Oblivion,the-elder-scrolls-iv-oblivion,OSE - Oblivion Save Editor,https://github.com/grahame-student/OSE,Not verified,Desktop app,grahame-student,2013-11
+The Planet Crafter,the-planet-crafter,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/the-planet-crafter/,Ours (in browser),Web (browser),Save Editors,
+The Planet Crafter,the-planet-crafter,The Planet Crafter Editor,https://github.com/Kartones/the-planet-crafter-savegame-editor,Works,Web (browser),Kartones,2025-06
+Titan Quest Anniversary Edition,titan-quest-anniversary-edition,TQVaultAE,https://github.com/EtienneLamoureux/TQVaultAE,Works,Desktop app,EtienneLamoureux,2026-06
+Undertale,undertale,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/undertale/,Ours (in browser),Web (browser),Save Editors,
+Undertale,undertale,Undertale Save Editor,https://github.com/Cofeiini/UndertaleSaveEditor,Works,Web (browser),Cofeiini,2026-10
+Undertale,undertale,Flowey's Time Machine,https://github.com/crumblingstatue/FloweysTimeMachine,Works,Web (browser),crumblingstatue,2022-06
+Unity Games,unity-games,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/unity-games/,Ours (in browser),Web (browser),Save Editors,
+Unreal Engine Games,unreal-engine-games,uesave,https://github.com/trumank/uesave,Works,Command line,trumank,2026-04
+Valheim,valheim,Valheim Character Editor,https://github.com/byt3m/Valheim-Character-Editor,Outdated,Desktop app,byt3m,2021-10
+Vampire Survivors,vampire-survivors,JSON / XML / Base64 Save Editor,https://saveeditors.org/games/vampire-survivors/,Ours (in browser),Web (browser),Save Editors,
+Vampire Survivors,vampire-survivors,vampire-survivors-savegame-editor,https://github.com/Kartones/vampire-survivors-savegame-editor,Works,Command line,Kartones,2026-05
+Xenoblade Chronicles 3,xenoblade-chronicles-3,Recordkeeper,https://github.com/roccodev/recordkeeper,Works,Web (browser),roccodev,2024-08
+Xenoblade Chronicles 3,xenoblade-chronicles-3,Xenoblade3 Save Editor,https://github.com/turtle-insect/Xenoblade3,Outdated,Windows (.NET 6),turtle-insect,
+Yakuza 0,yakuza-0,y0-cli-save,https://github.com/apocalyptech/y0-cli-save,Works,Command line,apocalyptech,2022-07
