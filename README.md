@@ -28,7 +28,7 @@ Not sure what kind of save you have? Drop it (or a ZIP with it) on the [home pag
 ## Save locations
 
 <!-- list:start -->
-**69 games**, 171 save paths across 15 platforms, 23 editable in the browser. Last synced from saveeditors.org on 2026-11-30.
+**69 games**, 171 save paths across 15 platforms, 23 editable in the browser. Last synced from saveeditors.org on 2026-12-02.
 
 Windows paths are shown here; macOS, Steam Deck / Linux, emulator and console paths are in the data files and on each game's page.
 
